@@ -5,6 +5,7 @@ def dtc_lines():
     #coordinate = []
     input_image = ".\\image\\sample.png"
     src = cv2.imread(input_image)
+    height, width = src.shape[:2]
     cpy = src.copy()
     gray = cv2.cvtColor(src, cv2.COLOR_BGR2GRAY)
     #canny = cv2.Canny(gray, 4700, 5000, apertureSize=5, L2gradient=True)
@@ -25,7 +26,7 @@ def dtc_lines():
     
     mask = cv2.inRange(gray, 0, 80)
     #print(mask)
-    return mask
+    return height, width, mask
 
 '''''
 dtc_lines()
