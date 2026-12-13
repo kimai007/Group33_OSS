@@ -22,10 +22,15 @@ def dtc_lines():
 
     return coordinate, cpy
     '''
+    
     mask = cv2.inRange(gray, 0, 80)
+    #print(mask)
     return mask
 
-'''object, cpy = dtc_lines()
+'''''
+dtc_lines()
+
+object, cpy = dtc_lines()
 print(object)
 
 cpy, color = dtc_lines()
