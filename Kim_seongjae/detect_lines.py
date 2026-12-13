@@ -2,14 +2,13 @@ import cv2
 import math
 
 def dtc_lines():
-    #coordinate = []
-    input_image = ".\\image\\sample.png"
+    image_name = input("Please, type the image name (ex. sample.png):")
+    path_frame = ".\\image\\"
+    input_image= path_frame + image_name
     src = cv2.imread(input_image)
     height, width = src.shape[:2]
     cpy = src.copy()
     gray = cv2.cvtColor(src, cv2.COLOR_BGR2GRAY)
-    #canny = cv2.Canny(gray, 4700, 5000, apertureSize=5, L2gradient=True)
-    #lines = cv2.HoughLinesP(canny, 0.8, math.pi / 180, 90, minLineLength=1, maxLineGap=40)
 
     '''for i in lines:
         #print(i)
